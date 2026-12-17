@@ -11,7 +11,7 @@ The easy way: open Claude Code or Codex and paste the prompt in [`PROMPT.md`](PR
 By hand (Python 3.9+, nothing to install):
 
 ```bash
-git clone https://github.com/mfreihaendig/ai-wrapped && cd ai-wrapped
+git clone https://github.com/mf-consulting-opensource/ai-wrapped && cd ai-wrapped
 python3 collect.py --year 2026            # reads your logs, writes wrapped-data.json (totals only)
 python3 build.py                          # writes my-wrapped/index.html
 open my-wrapped/index.html                # or double-click it

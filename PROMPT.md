@@ -3,7 +3,7 @@
 Paste this into Claude Code (or Codex) on your own computer. It counts your year from local logs and builds your page. Nothing leaves your machine unless you publish it yourself.
 
 ```text
-Make my "AI year wrapped" page with https://github.com/mfreihaendig/ai-wrapped.
+Make my "AI year wrapped" page with https://github.com/mf-consulting-opensource/ai-wrapped.
 
 1. Clone the repo into a new folder and read README.md and SCHEMA.md.
 2. Run: python3 collect.py --year <this year> --until <now, local time>
